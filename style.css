@@ -126,7 +126,8 @@ span {
 .home-img img {
     position: relative;
     top: 3rem;
-    width: 32vw;
+    max-width: 100%;
+    height: auto;
     border-radius: 50%;
     box-shadow: 0 0 25px var(--main-color);
     cursor: pointer;
@@ -484,7 +485,8 @@ span {
 }
 
 .img {
-    width: 35rem;
+    max-width: 100%;
+    height: auto;
     border-radius: 1%;
     border: 3px solid var(--main-color);
     box-shadow: 0 0 25px var(--main-color);
