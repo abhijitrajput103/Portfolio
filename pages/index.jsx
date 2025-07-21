@@ -2,8 +2,16 @@ import { useEffect, useState } from "react";
 import emailjs from "@emailjs/browser";
 import Image from "next/image";
 import {
-  SiHtml5, SiCss3, SiJavascript, SiReact, SiNextdotjs, SiTailwindcss,
-  SiNodedotjs, SiExpress, SiMongodb, SiMysql
+  SiHtml5,
+  SiCss3,
+  SiJavascript,
+  SiReact,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiNodedotjs,
+  SiExpress,
+  SiMongodb,
+  SiMysql,
 } from "react-icons/si";
 
 export default function Home() {
@@ -221,7 +229,7 @@ export default function Home() {
               <SiExpress color="#444" />
             </div>
           </div>
-          
+
           <div className="skill-box">
             <h3>Database</h3>
             <div className="skill-icons">
@@ -230,8 +238,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section >
-
+      </section>
 
       <section className="services" id="services">
         <h2 className="heading">Services</h2>
@@ -283,6 +290,45 @@ export default function Home() {
         <div className="projects-box">
           <h2 className="heading">Projects</h2>
           <div className="wrapper">
+            <div className="project-item">
+              <Image
+                className="img"
+                src="/Portfolio/mojito-website.png"
+                alt="Mojito Website Project"
+                style={{ width: "100%", height: "auto" }}
+                width={400}
+                height={300}
+              />
+              <h2>Mojito Website</h2>
+              <p>
+                This project is a modern, interactive web application built
+                using Next.js and React, with animations powered by GSAP
+                (GreenSock Animation Platform). The goal was to create a
+                visually engaging user experience by leveraging GSAP’s powerful
+                animation capabilities. Through this project, I explored
+                advanced animation techniques, responsive design, and seamless
+                integration of motion into a React-based workflow.
+              </p>
+              <div className="project-links">
+                <a
+                  href="https://github.com/abhijitrajput103/mojito-website"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+                >
+                  <i className="fa-brands fa-github"></i> GitHub
+                </a>
+                <a
+                  href="https://mojito-website-seven.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+                >
+                  <i className="fa-solid fa-globe"></i> Live Demo
+                </a>
+              </div>
+            </div>
+
             <div className="project-item">
               <Image
                 className="img"
@@ -425,42 +471,6 @@ export default function Home() {
                 </a>
               </div>
             </div>
-
-            <div className="project-item">
-              <Image
-                className="img"
-                src="/Portfolio/ECOMMERCE.webp"
-                alt="Blog Website Project"
-                style={{ width: "100%", height: "auto" }}
-                width={400}
-                height={300}
-              />
-              <h2>Ecommerce Website</h2>
-              <p>
-                A Ecommerce website built using React.js, Node.js and MongoDB.
-                The website allows admin to create, edit, and delete products,
-                and allows users to add product and make a payment from their
-                cart in user dashboard.
-              </p>
-              <div className="project-links">
-                <a
-                  href="https://github.com/abhijitrajput103/E-Mall"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-link"
-                >
-                  <i className="fa-brands fa-github"></i> GitHub
-                </a>
-                <a
-                  href="https://github.com/abhijitrajput103/E-Mall"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-link"
-                >
-                  <i className="fa-solid fa-globe"></i> Live Demo
-                </a>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -516,11 +526,7 @@ export default function Home() {
             <input type="submit" className="btn" value="Send Message" />
           </div>
         </form>
-        <a
-          href="/Portfolio/resume.pdf"
-          download
-          className="btn resume"
-        >
+        <a href="/Portfolio/resume.pdf" download className="btn resume">
           Download Resume
         </a>
       </section>
